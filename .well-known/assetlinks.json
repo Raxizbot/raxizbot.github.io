@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.raxizbot.twa",
+        "sha256_cert_fingerprints": ["0F:13:77:E8:02:77:62:C7:9A:78:69:83:0D:E2:90:0B:47:CC:B8:0B:B1:A2:96:E3:E5:26:D4:F6:F0:9E:8B:AD"]
+      }
+    }]
